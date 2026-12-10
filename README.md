@@ -1,1 +1,1 @@
-It's a 3-level olimpiade "Rush IT"
+It's a 3-levels olimpiade "Rush IT"
